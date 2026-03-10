@@ -1,0 +1,50 @@
+skincare-app/
+├── backend/                     # Java Spring Boot backend
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/example/skincare/
+│   │   │   │   ├── config/          # Security, CORS, etc.
+│   │   │   │   ├── controller/       # REST endpoints
+│   │   │   │   ├── dto/              # Data Transfer Objects
+│   │   │   │   ├── model/            # JPA entities
+│   │   │   │   ├── repository/       # Spring Data JPA interfaces
+│   │   │   │   ├── service/          # Business logic
+│   │   │   │   └── util/             # JWT utils, helpers
+│   │   │   └── resources/
+│   │   │       ├── application.properties
+│   │   │       └── data.sql          (optional initial data)
+│   │   └── test/                      # Unit tests
+│   ├── pom.xml                         # Maven dependencies
+│   └── mvnw, mvnw.cmd                   (Maven wrapper)
+│
+├── frontend/                    # React frontend
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── components/          # Reusable UI components
+│   │   │   ├── Navbar.js
+│   │   │   ├── Footer.js
+│   │   │   ├── PrivateRoute.js
+│   │   │   └── ...
+│   │   ├── pages/               # Page-level components
+│   │   │   ├── Landing.js
+│   │   │   ├── Login.js
+│   │   │   ├── Register.js
+│   │   │   ├── Quiz.js
+│   │   │   ├── Dashboard.js
+│   │   │   ├── Products.js
+│   │   │   ├── Diet.js
+│   │   │   ├── Profile.js
+│   │   │   └── ...
+│   │   ├── services/            # API calls (mock then real)
+│   │   │   └── api.js
+│   │   ├── utils/               # Helper functions
+│   │   ├── App.js
+│   │   ├── index.js
+│   │   └── styles/              # CSS or Tailwind files
+│   │       └── main.css
+│   ├── package.json
+│   └── README.md
+│
+├── .gitignore                    # Ignore node_modules, target, etc.
+└── README.md                     # Overall project description
